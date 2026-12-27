@@ -20,8 +20,10 @@ const Hero = () => {
 
           <div className="flex gap-5 mt-10">
             <a
-              href="/Resume.pdf"
-              download
+              href="/Gopinath-Resume.pdf"
+              download="Gopinath-Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-cyan-800 hover:bg-cyan-600 px-8 py-4 rounded-xl flex items-center gap-3 text-white transition"
             >
               <FaDownload />
@@ -45,13 +47,13 @@ const Hero = () => {
               <FaGithub className="hover:text-cyan-400 cursor-pointer" />
             </a>
 
-          <a
-  href="https://linkedin.com/in/gopinath-m1b0"
-  target="_blank"
-  rel="noreferrer"
->
-  <FaLinkedin className="hover:text-cyan-400 cursor-pointer" />
-</a>
+            <a
+              href="https://linkedin.com/in/gopinath-m1b0"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <FaLinkedin className="hover:text-cyan-400 cursor-pointer" />
+            </a>
           </div>
         </div>
 
@@ -59,7 +61,7 @@ const Hero = () => {
           <img
             src={profile}
             alt="Profile"
-            className="w-120 h-140 rounded-full  shadow-2xl"
+            className="w-110 h-130 rounded-full  shadow-2xl"
           />
         </div>
       </div>
